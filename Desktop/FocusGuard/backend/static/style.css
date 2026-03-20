@@ -1,0 +1,44 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #ffdde1, #ee9ca7);
+    text-align: center;
+    padding: 50px;
+}
+
+/* Title */
+h1 {
+    font-size: 42px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Cards */
+.card {
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    margin: 20px auto;
+    width: 320px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    font-size: 22px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Status Colors */
+.focused {
+    color: green;
+}
+
+.distracted {
+    color: red;
+}
+
+/* Chart */
+#chart {
+    margin-top: 30px;
+}

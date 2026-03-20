@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>FocusGuard Dashboard</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <h1>🚀 FocusGuard Dashboard</h1>
+    
+
+<a href="/logout" style="
+    position:absolute;
+    top:20px;
+    right:20px;
+    text-decoration:none;
+    background:red;
+    color:white;
+    padding:8px 12px;
+    border-radius:6px;
+">
+    Logout 🚪
+</a>
+
+    <div class="card" id="status">📊 Status: ...</div>
+    <div class="card" id="score">🔥 Score: ...</div>
+    <div class="card" id="face">👤 Face: ...</div>
+    <div class="card" id="focus_time">⏱️ Focus Time: 0 sec</div>
+<div class="card" id="distraction_time">⚠️ Distraction Time: 0 sec</div>
+
+    <!-- Graph -->
+    <canvas id="chart" width="400" height="200"></canvas>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- JS -->
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
